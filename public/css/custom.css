@@ -1,0 +1,545 @@
+body{
+    font-family:'Poppins',sans-serif;
+    background:#FFF7FB;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:270px;
+    min-height:100vh;
+    background:#F8C8DC;
+    padding:30px 22px;
+}
+.sidebar{
+
+    width:310px;
+
+}
+
+.sidebar a{
+
+    font-size:25px;
+
+    padding:18px 22px;
+
+}
+
+.sidebar a:hover{
+
+    background:white;
+
+    color:#E91E63;
+
+}
+
+.sidebar .active{
+
+    background:white;
+
+    color:#E91E63;
+
+}
+
+.sidebar h4 small{
+
+    font-size:18px;
+
+    color:#8A4B6A;
+
+}
+
+.main-content{
+
+    background:#FFF7FB;
+
+    min-height:100vh;
+
+}
+.card{
+
+    border:none;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    transition:.3s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h1{
+
+    font-size:65px;
+
+    font-weight:700;
+
+}
+
+.card h5{
+
+    font-size:24px;
+
+    font-weight:600;
+
+}
+/* =======================
+   TABLE MODERN
+======================= */
+
+.table{
+    width:100%;
+    background:#fff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.table thead tr{
+    background:#EC4899 !important;
+}
+
+.table thead th{
+
+    background:#EC4899 !important;
+
+    color:#fff !important;
+
+    border:none !important;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    padding:16px;
+
+}
+
+.table tbody td{
+
+    padding:15px;
+
+    vertical-align:middle;
+
+}
+
+.table tbody tr:nth-child(even){
+
+    background:#FFF6FB;
+
+}
+
+.table tbody tr:hover{
+
+    background:#FFE3F2;
+
+}
+/* =======================
+   BUTTON
+======================= */
+
+.btn{
+    border-radius:10px;
+    font-weight:500;
+}
+
+.btn-primary{
+    background:#EC4899;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#DB2777;
+}
+
+.btn-warning{
+    color:white;
+}
+
+.btn-danger{
+    border:none;
+}
+
+/* =======================
+   PAGE TITLE
+======================= */
+
+h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:#C2185B;
+
+}
+
+
+/* =======================
+   ALERT
+======================= */
+
+.alert{
+    border:none;
+    border-radius:15px;
+}
+/* =======================
+   NAVBAR MODERN
+======================= */
+
+.navbar{
+
+    background:white;
+
+    padding:20px 35px;
+
+    border-radius:0 0 20px 20px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+
+.text-pink{
+
+    color:#C2185B;
+
+}
+
+.navbar h3{
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.navbar small{
+
+    font-size:16px;
+
+    color:#777;
+
+}
+/*==========================
+LOGO
+==========================*/
+
+.logo-icon{
+
+    font-size:85px;
+
+}
+
+.logo-title{
+
+    font-size:48px;
+
+    font-weight:800;
+
+    line-height:1;
+
+    color:#C2185B;
+
+}
+
+.logo-subtitle{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#A11963;
+
+    margin-top:-8px;
+
+}
+
+/*==========================
+SIDEBAR MENU
+==========================*/
+
+.sidebar a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:#A11963;
+
+    padding:16px 20px;
+
+    margin-bottom:12px;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.sidebar a i{
+
+    font-size:28px;
+
+}
+
+.sidebar a:hover{
+
+    background:white;
+
+    color:#E91E63;
+
+    transform:translateX(6px);
+
+}
+.sidebar button{
+
+    font-size:22px;
+
+    padding:14px;
+
+}
+.container-fluid{
+    padding:30px;
+}
+
+.text-pink{
+    color:#C2185B;
+}
+
+.card-body{
+    padding:28px;
+}
+
+.card h5{
+    font-size:22px;
+}
+
+.card h1{
+    font-size:60px;
+    font-weight:700;
+}
+/* ==========================
+   WELCOME CARD
+========================== */
+
+.welcome-card{
+    background: white;
+    border-radius: 25px;
+    padding: 25px 35px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.welcome-icon{
+    width: 80px;
+    height: 80px;
+    background: #FFE4EF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-icon i{
+    font-size: 40px;
+    color: #E91E63;
+}
+
+.welcome-card h2{
+    font-size: 38px;
+    font-weight: 700;
+    color: #C2185B;
+    margin-bottom: 5px;
+}
+
+.welcome-card p{
+    margin: 0;
+    font-size: 18px;
+    color: #666;
+}
+
+.welcome-card span{
+    color: #E91E63;
+    font-weight: 600;
+}
+
+.welcome-card h5{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    color:#C2185B;
+
+}
+.welcome-card small{
+    font-size: 18px;
+    color: #777;
+}
+.dashboard-title{
+    font-size:48px;
+    font-weight:700;
+    color:#C2185B;
+}
+
+.dashboard-subtitle{
+    font-size:18px;
+    color:#777;
+}
+.dashboard-title{
+    font-size:48px;
+    font-weight:700;
+    color:#C2185B;
+}
+
+.dashboard-subtitle{
+    font-size:18px;
+    color:#777;
+}
+
+.card-icon{
+    font-size:70px;
+    opacity:.20;
+}
+
+.text-pink{
+    color:#C2185B;
+}
+
+.card p{
+    font-size:17px;
+}
+
+.card blockquote{
+    font-size:18px;
+    color:#666;
+    font-style:italic;
+}
+/*==========================
+DATE BOX
+==========================*/
+
+.date-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    background:#FFE4EF;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.date-icon i{
+
+    font-size:34px;
+
+    color:#E91E63;
+
+}
+
+.navbar h5{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:#333;
+
+}
+
+.navbar small{
+
+    font-size:18px;
+
+}
+.time-text{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:#8A4B6A !important;
+
+}
+
+.time-text i{
+
+    color:#E91E63 !important;
+
+    font-size:24px !important;
+
+}
+/* DASHBOARD PELATIH */
+
+.info-box{
+    background:#FFF6FB;
+    border-radius:18px;
+    padding:22px;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.info-box:hover{
+    transform:translateY(-5px);
+}
+
+.info-icon{
+    width:70px;
+    height:70px;
+    border-radius:18px;
+    background:#F8C8DC;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.info-icon i{
+    font-size:34px;
+    color:#C2185B;
+}
+
+.info-box h6{
+    color:#888;
+    margin-bottom:5px;
+    font-size:16px;
+}
+
+.info-box h4{
+    color:#C2185B;
+    font-size:26px;
+    font-weight:700;
+}
+
+.text-pink{
+    color:#C2185B;
+}
