@@ -56,15 +56,29 @@ class PelatihController extends Controller
      */
     public function edit(Pelatih $pelatih)
     {
-        //
+        return view('admin.pelatih.edit', compact('pelatih'));
     }
-
     /**
      * Update the specified resource in storage.
      */
     public function update(Request $request, Pelatih $pelatih)
     {
-        //
+        $request->validate([
+            'nama' => 'required',
+            'jenis_kelamin' => 'required',
+            'no_hp' => 'required',
+            'alamat' => 'required',
+        ]);
+
+        $pelatih->update([
+            'nama' => $request->nama,
+            'jenis_kelamin' => $request->jenis_kelamin,
+            'no_hp' => $request->no_hp,
+            'alamat' => $request->alamat,
+        ]);
+
+        return redirect()->route('pelatih.index')
+            ->with('success', 'Data pelatih berhasil diubah.');
     }
 
     /**
@@ -72,6 +86,9 @@ class PelatihController extends Controller
      */
     public function destroy(Pelatih $pelatih)
     {
-        //
+        $pelatih->delete();
+
+        return redirect()->route('pelatih.index')
+            ->with('success', 'Data pelatih berhasil dihapus.');
     }
 }
