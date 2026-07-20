@@ -38,13 +38,28 @@
 
                         <td>
 
-                            <a href="#" class="btn btn-warning btn-sm">
+                            <a href="{{ route('kelas.edit', $item->id) }}"
+                            class="btn btn-warning btn-sm">
                                 Edit
                             </a>
 
-                            <a href="#" class="btn btn-danger btn-sm">
-                                Hapus
-                            </a>
+                            <form action="{{ route('kelas.destroy', $item->id) }}"
+                                method="POST"
+                                style="display:inline;">
+
+                                @csrf
+                                @method('DELETE')
+
+                                <button
+                                    type="submit"
+                                    class="btn btn-danger btn-sm"
+                                    onclick="return confirm('Yakin ingin menghapus data ini?')">
+
+                                    Hapus
+
+                                </button>
+
+                            </form>
 
                         </td>
 

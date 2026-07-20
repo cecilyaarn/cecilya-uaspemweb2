@@ -36,7 +36,10 @@ Route::middleware(['auth', 'role:admin'])->group(function () {
         ->name('admin.dashboard');
    
     Route::resource('pelatih', PelatihController::class);
-    Route::resource('kelas', KelasController::class);
+    Route::resource('kelas', KelasController::class)
+    ->parameters([
+        'kelas' => 'kelas',
+    ]);
     Route::resource('siswa', SiswaController::class);
     Route::resource('jadwal', JadwalController::class);
     Route::get('/admin/nilai', [NilaiController::class, 'adminIndex'])

@@ -44,7 +44,7 @@ class KelasController extends Controller
         ]);
 
         return redirect()->route('kelas.index')
-                        ->with('success', 'Data kelas berhasil ditambahkan!');
+            ->with('success', 'Data kelas berhasil ditambahkan!');
     }
 
     /**
@@ -60,7 +60,9 @@ class KelasController extends Controller
      */
     public function edit(Kelas $kelas)
     {
-        //
+        $pelatih = User::where('role', 'pelatih')->get();
+
+        return view('admin.kelas.edit', compact('kelas', 'pelatih'));
     }
 
     /**
@@ -68,7 +70,18 @@ class KelasController extends Controller
      */
     public function update(Request $request, Kelas $kelas)
     {
-        //
+        $request->validate([
+            'nama_kelas' => 'required',
+            'user_id' => 'required',
+        ]);
+
+        $kelas->update([
+            'nama_kelas' => $request->nama_kelas,
+            'user_id' => $request->user_id,
+        ]);
+
+        return redirect()->route('kelas.index')
+            ->with('success', 'Data kelas berhasil diubah!');
     }
 
     /**
@@ -76,6 +89,9 @@ class KelasController extends Controller
      */
     public function destroy(Kelas $kelas)
     {
-        //
+        $kelas->delete();
+
+        return redirect()->route('kelas.index')
+            ->with('success', 'Data kelas berhasil dihapus!');
     }
 }
